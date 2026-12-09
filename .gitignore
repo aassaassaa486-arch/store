@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# App data and secrets
+*.db
+.env
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
